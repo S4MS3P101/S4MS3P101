@@ -1,10 +1,13 @@
+<div align="center">
+
 ### Hi there 👋
 
-![](https://komarev.com/ghpvc/?username=s4ms3p101&color=yellowgreen&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=s4ms3p101&color=yellowgreen&style=flat-square)
 
-- 🌱 I’m currently learning linux
+🌱 **Currently learning Linux** •  **BTW, I use Arch** 😎
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=s4ms3p101&show_icons=true&theme=gruvbox" alt="s4ms3p101" />
-  
-  - BTW I Use Arch 😎
+<br />
 
+<img src="https://github-readme-stats.vercel.app/api?username=s4ms3p101&show_icons=true&theme=gruvbox&hide_border=true" alt="s4ms3p101's GitHub Stats" />
+
+</div>
